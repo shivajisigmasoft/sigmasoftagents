@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sigmasoftagents",
+  "description": "Electronic part pricing, stock, and availability lookup plugin and skill.",
+  "owner": {
+    "name": "shivajisigmasoft",
+    "email": "shivaji.basu@sigmasoft.com"
+  },
+  "plugins": [
+    {
+      "name": "sigmasoftagents",
+      "source": "./",
+      "description": "Look up electronic part pricing, stock, and availability by part number.",
+      "version": "0.1.0"
+    }
+  ]
+}
