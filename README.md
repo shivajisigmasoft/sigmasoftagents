@@ -30,20 +30,20 @@ This repository works in **both** modes from a single source of truth:
 One-step install from GitHub (Claude Code 2.1.275 or later):
 
 ```text
-/plugin install sigmasoftagents --marketplace shivajigit/sigmasoftagents
+/plugin install sigmasoftagents --marketplace shivajisigmasoft/sigmasoftagents
 ```
 
 Or add the marketplace explicitly, then install:
 
 ```text
-/plugin marketplace add shivajigit/sigmasoftagents
+/plugin marketplace add shivajisigmasoft/sigmasoftagents
 /plugin install sigmasoftagents@sigmasoftagents
 ```
 
 For local development, point Claude Code at your clone:
 
 ```bash
-git clone https://github.com/shivajigit/sigmasoftagents.git
+git clone https://github.com/shivajisigmasoft/sigmasoftagents.git
 claude --plugin-dir ./sigmasoftagents
 ```
 
