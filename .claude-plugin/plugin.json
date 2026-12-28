@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "sigmasoftagents",
+  "version": "0.1.0",
+  "description": "Look up electronic part pricing, stock, and availability by part number.",
+  "author": {
+    "name": "shivajisigmasoft",
+    "email": "shivaji.basu@sigmasoft.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "electronics",
+    "part-pricing",
+    "inventory",
+    "mpn",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "api.concentricsilicon.com"
+    ]
+  }
+}
